@@ -1,0 +1,248 @@
+{
+  "purpose": "Read-only verified provenance; not training queues. Original/corrected objectives are identical. New comparisons use corrected manifests for every model.",
+  "references": [
+    {
+      "checkpoint": "SOURCE_ROOT/Baseline/BDD100k/train_models/moe_stage3/checkpoints/best.pt",
+      "checkpoint_fields": [
+        "model",
+        "optimizer",
+        "scheduler",
+        "epoch",
+        "best_metric",
+        "config"
+      ],
+      "checkpoint_sha256": "67fb35329b9107d3d1cd3b07efa4ef6dea6e1c728653a570b208c579e662663b",
+      "config": {
+        "amp_dtype": "float16",
+        "backbone_lr": 2e-05,
+        "backbone_name": "convnextv2_tiny.fcmae_ft_in1k",
+        "batch_size": 32,
+        "command": "train",
+        "compile": false,
+        "data_root": "SOURCE_DATA/bdd100k",
+        "det_train_json": "SOURCE_DATA/det_v2_train_release.json",
+        "det_val_json": "SOURCE_DATA/det_v2_val_release.json",
+        "device": "cuda:0",
+        "epochs": 50,
+        "experiment_dir": "experiments/moe_stage3",
+        "expert_lr": 0.0001,
+        "grad_clip_norm": 1.0,
+        "head_lr": 0.0001,
+        "image_size": 224,
+        "metadata_dir": "SOURCE_DATA/metadata",
+        "min_lr": 1e-06,
+        "no_pretrained": false,
+        "num_workers": 8,
+        "resume": "",
+        "scene_to_id": {
+          "city street": 0,
+          "gas stations": 5,
+          "highway": 1,
+          "parking lot": 3,
+          "residential": 2,
+          "tunnel": 4
+        },
+        "seed": 42,
+        "stage": "stage3_moe",
+        "time_to_id": {
+          "dawn/dusk": 2,
+          "daytime": 0,
+          "night": 1
+        },
+        "weather_to_id": {
+          "clear": 0,
+          "foggy": 4,
+          "overcast": 1,
+          "partly cloudy": 2,
+          "rainy": 3,
+          "snowy": 5
+        },
+        "weight_decay": 0.0001,
+        "weighted_sampling": false
+      },
+      "config_mismatches": {},
+      "epoch": 2,
+      "name": "bdd_original",
+      "new_comparison_policy": "all retrained using disjoint manifests; historical outputs not reused",
+      "parameters": 45018270,
+      "strict_state_load": true
+    },
+    {
+      "checkpoint": "SOURCE_ROOT/Baseline/Nuimages/experiments/nuimages_moe_stage3/checkpoints/best.pt",
+      "checkpoint_fields": [
+        "model",
+        "optimizer",
+        "scheduler",
+        "epoch",
+        "best_metric",
+        "config"
+      ],
+      "checkpoint_sha256": "12b18be642aeb33e5a36924d96a61724e7c4e3b2dc6cd25b9f580a072a879f78",
+      "config": {
+        "amp_dtype": "float16",
+        "backbone_lr": 2e-05,
+        "backbone_name": "convnextv2_tiny.fcmae_ft_in1k",
+        "batch_size": 32,
+        "command": "train",
+        "compile": false,
+        "condition_semantics": {
+          "scene": "illumination",
+          "time": "motion",
+          "weather": "location"
+        },
+        "device": "cuda:0",
+        "early_stopping_min_delta": 0.0001,
+        "early_stopping_patience": 10,
+        "epochs": 50,
+        "experiment_dir": "SOURCE_DATA/nuimages_moe_stage3",
+        "expert_lr": 0.0001,
+        "grad_clip_norm": 1.0,
+        "head_lr": 0.0001,
+        "image_size": 224,
+        "metadata_dir": "SOURCE_DATA/nuimages_metadata",
+        "min_lr": 1e-06,
+        "no_pretrained": false,
+        "num_workers": 8,
+        "object_semantics": {
+          "slot_0": "car",
+          "slot_1": "pedestrian",
+          "slot_2": "traffic_cone"
+        },
+        "resume": "",
+        "scene_to_id": {
+          "day": 0,
+          "night": 2,
+          "twilight": 1
+        },
+        "seed": 42,
+        "stage": "stage3_moe",
+        "time_to_id": {
+          "fast": 2,
+          "stopped": 0,
+          "urban": 1
+        },
+        "weather_to_id": {
+          "boston-seaport": 0,
+          "singapore-onenorth": 1,
+          "singapore-queenstown": 2
+        },
+        "weight_decay": 0.0001,
+        "weighted_sampling": false
+      },
+      "config_mismatches": {},
+      "epoch": 3,
+      "name": "nu_original",
+      "new_comparison_policy": "all retrained using disjoint manifests; historical outputs not reused",
+      "parameters": 45015192,
+      "strict_state_load": true
+    },
+    {
+      "checkpoint": "SOURCE_ROOT/Revision-Adv-Evaluation-ESWA/revised_experiments/results/models/bdd100k/csa_disjoint_seed42/checkpoints/best.pt",
+      "checkpoint_fields": [
+        "model",
+        "epoch",
+        "best_validation_macro_auroc",
+        "config"
+      ],
+      "checkpoint_sha256": "67fb60bc6ba37637d50b5fbeba2a4aac193343a3e3bfe44c65ccb0164a810a37",
+      "config": {
+        "amp_dtype": "float16",
+        "backbone_lr": 2e-05,
+        "backbone_name": "convnextv2_tiny.fcmae_ft_in1k",
+        "batch_size": 32,
+        "device": "cuda:0",
+        "early_stopping_min_delta": 0.0001,
+        "early_stopping_patience": 10,
+        "epochs": 100,
+        "expert_lr": 0.0001,
+        "grad_clip_norm": 1.0,
+        "head_lr": 0.0001,
+        "historical_split_audit": {
+          "dataset": "bdd100k",
+          "overlap": {
+            "train__test_fixed": {
+              "count": 0,
+              "examples": []
+            },
+            "train__val": {
+              "count": 0,
+              "examples": []
+            },
+            "val__test_fixed": {
+              "count": 10000,
+              "examples": [
+                "bdd100k/val/b1c66a42-6f7d68ca.jpg",
+                "bdd100k/val/b1c81faa-3df17267.jpg",
+                "bdd100k/val/b1c81faa-c80764c5.jpg",
+                "bdd100k/val/b1c9c847-3bda4659.jpg",
+                "bdd100k/val/b1ca2e5d-84cf9134.jpg"
+              ]
+            }
+          },
+          "sizes": {
+            "test_fixed": 10000,
+            "train": 62877,
+            "val": 16986
+          },
+          "test_disjoint_from_train_and_validation": false
+        },
+        "image_size": 224,
+        "max_train_batches": 0,
+        "max_val_batches": 0,
+        "metadata_dir": "SOURCE_ROOT/Baseline/BDD100k/data/metadata_files/metadata-New",
+        "min_lr": 1e-06,
+        "no_pretrained": false,
+        "num_workers": 8,
+        "original_training_source": "SOURCE_ROOT/Baseline/BDD100k/scripts/bdd100k_moe_train.py",
+        "original_training_source_sha256": "7923906763fe673115eaf60e442b5637a0428296629015ba26354d396dbb3a11",
+        "output_dir": "SOURCE_ROOT/Revision-Adv-Evaluation-ESWA/revised_experiments/results/models/bdd100k/csa_disjoint_seed42",
+        "scene_to_id": {
+          "city street": 0,
+          "gas stations": 5,
+          "highway": 1,
+          "parking lot": 3,
+          "residential": 2,
+          "tunnel": 4
+        },
+        "seed": 42,
+        "stage": "stage3_moe",
+        "test_set_used_for_training_or_selection": false,
+        "time_to_id": {
+          "dawn/dusk": 2,
+          "daytime": 0,
+          "night": 1
+        },
+        "validation_audit": {
+          "historical_checkpoint_selection_repaired": false,
+          "original_validation_count": 16986,
+          "removed_train_or_test_overlap": 10000,
+          "retained_validation_count": 6986
+        },
+        "weather_to_id": {
+          "clear": 0,
+          "foggy": 4,
+          "overcast": 1,
+          "partly cloudy": 2,
+          "rainy": 3,
+          "snowy": 5
+        },
+        "weight_decay": 0.0001,
+        "weighted_sampling": false
+      },
+      "config_mismatches": {},
+      "epoch": 3,
+      "name": "bdd_corrected",
+      "new_comparison_policy": "all retrained using disjoint manifests; historical outputs not reused",
+      "parameters": 45018270,
+      "strict_state_load": true
+    }
+  ],
+  "source_sha256": {
+    "SOURCE_ROOT/Baseline/BDD100k/scripts/bdd100k_moe_test.py": "5f7f2ff95a09a092e29f0a755c72c9f30bb3d20e8e149391b9d623ec537f6824",
+    "SOURCE_ROOT/Baseline/BDD100k/scripts/bdd100k_moe_train.py": "7923906763fe673115eaf60e442b5637a0428296629015ba26354d396dbb3a11",
+    "SOURCE_ROOT/Baseline/BDD100k/scripts/preprocessing-script/bdd100k_moe.py": "964175a544042268488e0b492f51f0b9b44517f7cb77e8479ef8461443bc396d",
+    "SOURCE_ROOT/Baseline/Nuimages/Scripts/nuimages_moe_test.py": "8840d2fae4323c842efd4b9c8c978c6d46bd13f569d3fbca391466cfee41532b",
+    "SOURCE_ROOT/Baseline/Nuimages/Scripts/nuimages_moe_train.py": "971eef4ca6559dc8fa3326a95f3f3d46bb87bff1a7f56b6047da786fe8d5cac1",
+    "SOURCE_ROOT/Revision-Adv-Evaluation-ESWA/revised_experiments/revision/train_csa.py": "4c97f2d58d6d351137b0d32c617f252486bdc049c28a01ed7e0483b3f292ffee"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "amp": true,
+  "amp_dtype": "float16",
+  "batch_size": 32,
+  "epochs": 100,
+  "experiment_version": "v1",
+  "image_size": 224,
+  "loss": {
+    "assignment_floor": 0.1,
+    "context_loss_weight": 1.0,
+    "context_prior": 20.0,
+    "context_risk_weight": 0.5,
+    "router_weight": 1.0,
+    "specialization_weight": 1.0,
+    "temperature": 0.25,
+    "warmup_epochs": 2
+  },
+  "model": {
+    "backbone": "convnextv2_tiny.fcmae_ft_in1k",
+    "num_experts": 2,
+    "pretrained": true,
+    "variant": "revised"
+  },
+  "optimizer": {
+    "backbone_lr": 2e-05,
+    "clip_norm": 1.0,
+    "head_lr": 0.0001,
+    "min_lr": 1e-06,
+    "weight_decay": 0.0001
+  },
+  "selection": {
+    "metric": "macro_f1",
+    "min_delta": 0.0001,
+    "patience": 10
+  },
+  "stages": {
+    "stage1_epochs": 0,
+    "stage2_epochs": 0
+  },
+  "workers": 8
+}
