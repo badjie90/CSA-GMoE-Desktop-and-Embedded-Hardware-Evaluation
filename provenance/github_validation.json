@@ -1,0 +1,52 @@
+{
+  "tests": {
+    "passed": 87,
+    "skipped": 1,
+    "skip": "CUDA-only test without CUDA access"
+  },
+  "prepared_manifest_hashes_and_original_identities_verified": [
+    "bdd100k",
+    "nuimages"
+  ],
+  "readme_bash_blocks_validated": 31,
+  "readme_python_snippets_parse": true,
+  "worker_dry_run_gpu_ids": [
+    0,
+    1
+  ],
+  "worker_paths_with_spaces_checked": true,
+  "manifest_repeat_safe_and_mutation_rejected": true,
+  "git_index_check": {
+    "files_checked": 61,
+    "total_bytes": 2797154,
+    "largest_files": [
+      {
+        "bytes": 924887,
+        "file": "data/manifests/bdd100k/train.json.gz"
+      },
+      {
+        "bytes": 575011,
+        "file": "data/manifests/nuimages/train.json.gz"
+      },
+      {
+        "bytes": 200404,
+        "file": "provenance/checkpoint_index.json"
+      },
+      {
+        "bytes": 157042,
+        "file": "data/manifests/nuimages/test.json.gz"
+      },
+      {
+        "bytes": 146426,
+        "file": "data/manifests/bdd100k/test.json.gz"
+      }
+    ],
+    "problems": [],
+    "scope": "Git index",
+    "note": "This lightweight check does not replace reviewing the staged file list."
+  },
+  "generated_payloads_ignored": true,
+  "training_started": false,
+  "jetson_runner_sha256": "73ba12dcc8d5da2f9c333c32f4695d214d801ffb3e8ac86963d16ae364081f24",
+  "source_only_package": true
+}

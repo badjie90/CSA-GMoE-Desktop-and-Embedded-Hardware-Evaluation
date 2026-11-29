@@ -1,0 +1,42 @@
+{
+  "bdd100k": {
+    "image_root_contract": "BDD images/100k or nuImages samples directory",
+    "policy": "Only the image-root prefix was removed. The original path-sensitive hashes remain checkpoint identities; separately verified portable hashes bind the distributed files.",
+    "portable_partition_hashes": {
+      "test": "5f301cc967b5e14f256ad62fe95f217e4514105789419e0e763e52934c0aded2",
+      "train": "3924fcbdc6e5b150ebe5144ca8c68a73cf83d589ca9edb292ed219db6444efa6",
+      "val": "3a2e6f34089c6339cea87cd863f669f4216fe0baf31779ede03da624b96e19c1"
+    },
+    "semantic_hashes": {
+      "test": "f81eed448b5b02895c1f8b94bce1cd49c142b034b93acfef40d1fe57ac989d2a",
+      "train": "9342925cc60a7c1981e28d3e0165a2d41608e3d4a3dc992f5f82282839ad4460",
+      "val": "f10391f134ec51db691a9aa033a8e6753fab576bdf7da3ee72fcf47ec4e16e09"
+    },
+    "source_partition_hashes": {
+      "test": "14c0dfbd5fc0838c8d9f151354b2a60185a73725f07b132c214253698fb7680d",
+      "train": "c939512dc858aefd07e6f8f1d9078633b0d59902b04da3827dff6622dcef4a93",
+      "val": "0f51cceed336efec94497da0ea52b329db234d1a1ad84b952a32df391510ddff"
+    },
+    "version": 1
+  },
+  "nuimages": {
+    "image_root_contract": "BDD images/100k or nuImages samples directory",
+    "policy": "Only the image-root prefix was removed. The original path-sensitive hashes remain checkpoint identities; separately verified portable hashes bind the distributed files.",
+    "portable_partition_hashes": {
+      "test": "fd8e68e8c765e186dace2e4ca906ab27ff6b4dd69f53c9143396728f5a74a32f",
+      "train": "a888872e5d8a5665f337590088e9a6364ba0fae9a1f742d591077e489a76c102",
+      "val": "65115d369b3073ab06e9c3e21fa7a3ffc7ed6d99895e1b5cceef48e0a9e34c5b"
+    },
+    "semantic_hashes": {
+      "test": "404c22a16ace85c4c1e6ac31e3f9f6b503f0e7db3049e1c0168505a5e345a879",
+      "train": "dc7c415e13691889c539215bda5313e33d8a30ccd36474e63d26a2bffe8dadce",
+      "val": "6ad34260635314d8189fbdeb0a78259e8f30d1a9723f11671923f7821c61684f"
+    },
+    "source_partition_hashes": {
+      "test": "0d12db19f226dcf60ff7e72483d364b305b3e2066e86b34acfd7d46fe9509edb",
+      "train": "0714e0f49e2c413fe8145baa63295808e688c2b0e1551d9ede257f68cfc1b89e",
+      "val": "8147a993b7172f8c4c751e817f6ed24d9d9bd367ef89f61df583b65f95d94525"
+    },
+    "version": 1
+  }
+}

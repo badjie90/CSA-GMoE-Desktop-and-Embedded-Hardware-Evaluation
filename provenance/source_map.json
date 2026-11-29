@@ -1,0 +1,110 @@
+[
+  {
+    "file": "redesigned/__init__.py",
+    "original_sha256": "1744466bff9738ad4432caf44906a744c42230bd2492549726a8a41a8e3ce9b5",
+    "distributed_sha256": "1744466bff9738ad4432caf44906a744c42230bd2492549726a8a41a8e3ce9b5",
+    "policy": "Only author-specific path strings and test reference-source locations may change; learning/evaluation logic retained."
+  },
+  {
+    "file": "redesigned/common.py",
+    "original_sha256": "1f72b06158bf85262e1033e99f6b67b31e3c4fb7f586804b43ce4f9278dd3d9f",
+    "distributed_sha256": "1f72b06158bf85262e1033e99f6b67b31e3c4fb7f586804b43ce4f9278dd3d9f",
+    "policy": "Only author-specific path strings and test reference-source locations may change; learning/evaluation logic retained."
+  },
+  {
+    "file": "redesigned/data.py",
+    "original_sha256": "79b003aee6e33ce94854f2439b30d65dea18134f4815153e59f0b89d5ed2b762",
+    "distributed_sha256": "d54562c90bdb4ccb513029102db7bb72562995c02efe3b30bc868625fd3bfeed",
+    "policy": "Only author-specific path strings and test reference-source locations may change; learning/evaluation logic retained."
+  },
+  {
+    "file": "redesigned/evaluate.py",
+    "original_sha256": "956eac296cc666ec12c416ab2de311b2eb4eeee5f808a88f193bf6c3efc12688",
+    "distributed_sha256": "956eac296cc666ec12c416ab2de311b2eb4eeee5f808a88f193bf6c3efc12688",
+    "policy": "Only author-specific path strings and test reference-source locations may change; learning/evaluation logic retained."
+  },
+  {
+    "file": "redesigned/export.py",
+    "original_sha256": "9dad2cde02a21642913901a57b523c007b560ab72489344c80a53612082b6733",
+    "distributed_sha256": "9dad2cde02a21642913901a57b523c007b560ab72489344c80a53612082b6733",
+    "policy": "Only author-specific path strings and test reference-source locations may change; learning/evaluation logic retained."
+  },
+  {
+    "file": "redesigned/hardware.py",
+    "original_sha256": "1944569991f630fb3618ce2ebe6d8a0b712fe036619933577d7dcba77059062c",
+    "distributed_sha256": "1944569991f630fb3618ce2ebe6d8a0b712fe036619933577d7dcba77059062c",
+    "policy": "Only author-specific path strings and test reference-source locations may change; learning/evaluation logic retained."
+  },
+  {
+    "file": "redesigned/jetson_pack.py",
+    "original_sha256": "b4efc56baa1df5e228b2b29bef94bfee2a512806265429aedfd9cb7d025bca5b",
+    "distributed_sha256": "b4efc56baa1df5e228b2b29bef94bfee2a512806265429aedfd9cb7d025bca5b",
+    "policy": "Only author-specific path strings and test reference-source locations may change; learning/evaluation logic retained."
+  },
+  {
+    "file": "redesigned/jobs.py",
+    "original_sha256": "eeac6e0eb8f7fce4fc0c5dd93e403ab94e57642a208f37e0738ee8d91a1eb232",
+    "distributed_sha256": "eeac6e0eb8f7fce4fc0c5dd93e403ab94e57642a208f37e0738ee8d91a1eb232",
+    "policy": "Only author-specific path strings and test reference-source locations may change; learning/evaluation logic retained."
+  },
+  {
+    "file": "redesigned/losses.py",
+    "original_sha256": "b1bd326f17d1c797e57eb654f0e9233756cc6b959d932186ddd9bb45c0cbfb85",
+    "distributed_sha256": "b1bd326f17d1c797e57eb654f0e9233756cc6b959d932186ddd9bb45c0cbfb85",
+    "policy": "Only author-specific path strings and test reference-source locations may change; learning/evaluation logic retained."
+  },
+  {
+    "file": "redesigned/models.py",
+    "original_sha256": "47ee1b60f543d835ace3e02402f546b9613dc949722e5c2fbce56c7256b6f578",
+    "distributed_sha256": "47ee1b60f543d835ace3e02402f546b9613dc949722e5c2fbce56c7256b6f578",
+    "policy": "Only author-specific path strings and test reference-source locations may change; learning/evaluation logic retained."
+  },
+  {
+    "file": "redesigned/report.py",
+    "original_sha256": "ccbc182cb841baa0761e021dc8aecdf62fb16ac8d0941a8466e03097a7e77c0d",
+    "distributed_sha256": "ccbc182cb841baa0761e021dc8aecdf62fb16ac8d0941a8466e03097a7e77c0d",
+    "policy": "Only author-specific path strings and test reference-source locations may change; learning/evaluation logic retained."
+  },
+  {
+    "file": "redesigned/train.py",
+    "original_sha256": "785b535aa98d16a504f5ae301d6ab534aea69126b2943759b972b87ee42fdd4b",
+    "distributed_sha256": "785b535aa98d16a504f5ae301d6ab534aea69126b2943759b972b87ee42fdd4b",
+    "policy": "Only author-specific path strings and test reference-source locations may change; learning/evaluation logic retained."
+  },
+  {
+    "file": "tests/test_amp.py",
+    "original_sha256": "2b71be9ff4e0952150083e9dc442db1ddf0fc2a955eae334b2b52f5d7eb51c2d",
+    "distributed_sha256": "2b71be9ff4e0952150083e9dc442db1ddf0fc2a955eae334b2b52f5d7eb51c2d",
+    "policy": "Only author-specific path strings and test reference-source locations may change; learning/evaluation logic retained."
+  },
+  {
+    "file": "tests/test_core.py",
+    "original_sha256": "dca4aa7bd492c4bdcb97b280d6096f453193255364689c7328e98bc004968e24",
+    "distributed_sha256": "6784ee6bde3640389d9da1452398a40ea2cb773aff5f8b8c1314e5dcae836ec8",
+    "policy": "Only author-specific path strings and test reference-source locations may change; learning/evaluation logic retained."
+  },
+  {
+    "file": "tests/test_jetson_pack.py",
+    "original_sha256": "6c6807f9698ae51560392e24b92eb6826373b37f19082c6dcbc434317c85a3a7",
+    "distributed_sha256": "6c6807f9698ae51560392e24b92eb6826373b37f19082c6dcbc434317c85a3a7",
+    "policy": "Only author-specific path strings and test reference-source locations may change; learning/evaluation logic retained."
+  },
+  {
+    "file": "tests/test_jetson_runner.py",
+    "original_sha256": "33da03a4ee553715ee8ff56f65b471147ad39a4f5bb3d66c0a44ce578554676a",
+    "distributed_sha256": "33da03a4ee553715ee8ff56f65b471147ad39a4f5bb3d66c0a44ce578554676a",
+    "policy": "Only author-specific path strings and test reference-source locations may change; learning/evaluation logic retained."
+  },
+  {
+    "file": "reference_sources/BDD100k/scripts/bdd100k_moe_train.py",
+    "original_sha256": "7923906763fe673115eaf60e442b5637a0428296629015ba26354d396dbb3a11",
+    "distributed_sha256": "acfab079718bb36e7a64ecc06cea6293d432a8bd45a1ffac6d506a6caeb93a71",
+    "policy": "Historical model/loss definitions retained for equivalence tests; only machine-specific path strings replaced."
+  },
+  {
+    "file": "reference_sources/Nuimages/Scripts/nuimages_moe_train.py",
+    "original_sha256": "971eef4ca6559dc8fa3326a95f3f3d46bb87bff1a7f56b6047da786fe8d5cac1",
+    "distributed_sha256": "28b4c557f5dda8a582fb52a5d129401ff8b8b27dc90b30e90d7fa885c293f726",
+    "policy": "Historical model/loss definitions retained for equivalence tests; only machine-specific path strings replaced."
+  }
+]

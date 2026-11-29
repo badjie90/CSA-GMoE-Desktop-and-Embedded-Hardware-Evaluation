@@ -1,0 +1,6 @@
+{
+  "file": "jetson/run_onnx.py",
+  "sha256": "73ba12dcc8d5da2f9c333c32f4695d214d801ffb3e8ac86963d16ae364081f24",
+  "source": "Actual returned Jetson evaluation script",
+  "policy": "Exact measured runner, including support for two-field and three-field VDD_IN readings. No manual patch is needed."
+}
