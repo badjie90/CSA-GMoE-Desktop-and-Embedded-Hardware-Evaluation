@@ -1,0 +1,72 @@
+{
+  "purpose": "Four fixed seed42 full ONNX graphs and exact paired deployment input packs for Orin Nano; not Jetson performance results.",
+  "models": [
+    {
+      "dataset": "bdd100k",
+      "variant": "conventional",
+      "seed": 42,
+      "model": "models/bdd100k/conventional/seed42/model.onnx",
+      "original_server_model": "/mnt/nvme1n1/bbadjie/SEAS/AAutonomous/Baseline/Redesign/results/v1/runs/bdd100k/conventional/seed42/onnx/model.onnx",
+      "model_sha256": "828bd51274c1d143ba7f59cb9c52e1f789e6c4970b529e6d01051bad54242b68",
+      "model_bytes": 175452483
+    },
+    {
+      "dataset": "bdd100k",
+      "variant": "revised",
+      "seed": 42,
+      "model": "models/bdd100k/revised/seed42/model.onnx",
+      "original_server_model": "/mnt/nvme1n1/bbadjie/SEAS/AAutonomous/Baseline/Redesign/results/v1/runs/bdd100k/revised/seed42/onnx/model.onnx",
+      "model_sha256": "545770314697c1bdda63c384aae8048483edbbe605eb492e11917831206f49d4",
+      "model_bytes": 175452483
+    },
+    {
+      "dataset": "nuimages",
+      "variant": "conventional",
+      "seed": 42,
+      "model": "models/nuimages/conventional/seed42/model.onnx",
+      "original_server_model": "/mnt/nvme1n1/bbadjie/SEAS/AAutonomous/Baseline/Redesign/results/v1/runs/nuimages/conventional/seed42/onnx/model.onnx",
+      "model_sha256": "a67ad2501041533478ef2373246d889226b401197a0abb7c4af05358d4bd2d26",
+      "model_bytes": 175452483
+    },
+    {
+      "dataset": "nuimages",
+      "variant": "revised",
+      "seed": 42,
+      "model": "models/nuimages/revised/seed42/model.onnx",
+      "original_server_model": "/mnt/nvme1n1/bbadjie/SEAS/AAutonomous/Baseline/Redesign/results/v1/runs/nuimages/revised/seed42/onnx/model.onnx",
+      "model_sha256": "19bc92aa1ad3869e8f865456fd2b9d52ade05d0647949b443db7d6283d71920e",
+      "model_bytes": 175452483
+    }
+  ],
+  "datasets": {
+    "bdd100k": {
+      "n": 1000,
+      "full_test_n": 10000,
+      "positive_counts": [
+        987,
+        306,
+        821
+      ],
+      "selection": {
+        "method": "First N IDs sorted by SHA256(UTF8(f\"{selection_seed}:{id}\")); 0 means all",
+        "samples_requested": 1000,
+        "selection_seed": 2026
+      }
+    },
+    "nuimages": {
+      "n": 1000,
+      "full_test_n": 16445,
+      "positive_counts": [
+        675,
+        534,
+        270
+      ],
+      "selection": {
+        "method": "First N IDs sorted by SHA256(UTF8(f\"{selection_seed}:{id}\")); 0 means all",
+        "samples_requested": 1000,
+        "selection_seed": 2026
+      }
+    }
+  },
+  "components_note": "The full model graph includes backbone, gate, all experts and fusion. Separate component ONNX files remain on server and are not required by this runner. The original export manifest retains their hashes."
+}

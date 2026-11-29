@@ -1,0 +1,35 @@
+--- jetson/run_onnx.py.original	2026-11-25 11:51:44.000000000 +0000
++++ jetson/run_onnx.py	2026-11-26 16:17:27.793866370 +0000
+@@ -40,20 +40,25 @@
+ 
+ 
+ def parse_power(line, rail):
+-    """Return the *current* rail reading in W, never the running-average field.
++    """Return the current rail power in watts.
+ 
+-    Jetson tegrastats versions emit either ``5000mW/4900mW`` or ``5000/4900``;
+-    the unitless representation is interpreted as milliwatts and recorded as
+-    such in the output metadata. This does not establish a rail's coverage.
++    Supports two-field and three-field tegrastats formats.
++    Unitless readings are interpreted as milliwatts.
+     """
+-    match = re.search(r'(?:^|\s)' + re.escape(rail) +
+-                      r'\s+([+-]?\d+(?:\.\d+)?)\s*(mW|W)?\s*/\s*'
+-                      r'([+-]?\d+(?:\.\d+)?)\s*(mW|W)?(?:\s|$)', line)
++    match = re.search(
++        r'(?:^|\s)' + re.escape(rail) +
++        r'\s+([+-]?\d+(?:\.\d+)?)\s*(mW|W)?'
++        r'(?:\s*/\s*[+-]?\d+(?:\.\d+)?\s*(?:mW|W)?){1,2}'
++        r'(?=\s|$)', line)
++
+     if match is None:
+         return None
++
+     value = float(match.group(1))
++
+     if value < 0:
+         raise ValueError('A negative rail power reading is invalid')
++
+     return value if match.group(2) == 'W' else value / 1000.
+ 
+ 

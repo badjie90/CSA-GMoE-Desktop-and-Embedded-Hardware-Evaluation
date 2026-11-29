@@ -1,0 +1,78 @@
+{
+  "all_classes_have_positive_and_negative": true,
+  "classes": [
+    "car",
+    "pedestrian",
+    "traffic_cone"
+  ],
+  "context_maps": [
+    {
+      "boston-seaport": 0,
+      "singapore-onenorth": 1,
+      "singapore-queenstown": 2
+    },
+    {
+      "day": 0,
+      "night": 2,
+      "twilight": 1
+    },
+    {
+      "fast": 2,
+      "stopped": 0,
+      "urban": 1
+    }
+  ],
+  "context_names": [
+    "location",
+    "illumination",
+    "motion"
+  ],
+  "dataset": "nuimages",
+  "files": {
+    "images.npy": {
+      "sha256": "956c687f0e598b04a38bab28878f9d0993808ec4c44c50ab3d41cf5d9130c835"
+    },
+    "metadata.npz": {
+      "sha256": "7779d7c66a79e634848ebcae0ca0442ac865b588e06f2e2980424d8f346f770c"
+    }
+  },
+  "full_test_n": 16445,
+  "interpretation": "Fixed paired deployment evaluation. A subset is not the full test set. The selection does not use labels or model performance.",
+  "manifest_hashes": {
+    "test": "0d12db19f226dcf60ff7e72483d364b305b3e2066e86b34acfd7d46fe9509edb",
+    "train": "0714e0f49e2c413fe8145baa63295808e688c2b0e1551d9ede257f68cfc1b89e",
+    "val": "8147a993b7172f8c4c751e817f6ed24d9d9bd367ef89f61df583b65f95d94525"
+  },
+  "n": 1000,
+  "negative_counts": [
+    325,
+    466,
+    730
+  ],
+  "positive_counts": [
+    675,
+    534,
+    270
+  ],
+  "preprocessing": {
+    "crop": 224,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "short_side": 255,
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "scope": "paired_subset",
+  "selection": {
+    "method": "First N IDs sorted by SHA256(UTF8(f\"{selection_seed}:{id}\")); 0 means all",
+    "samples_requested": 1000,
+    "selection_seed": 2026
+  },
+  "version": 1
+}

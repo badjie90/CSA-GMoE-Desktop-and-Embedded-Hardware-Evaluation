@@ -1,0 +1,84 @@
+{
+  "all_classes_have_positive_and_negative": true,
+  "classes": [
+    "car",
+    "pedestrian",
+    "traffic_sign"
+  ],
+  "context_maps": [
+    {
+      "clear": 0,
+      "foggy": 4,
+      "overcast": 1,
+      "partly cloudy": 2,
+      "rainy": 3,
+      "snowy": 5
+    },
+    {
+      "city street": 0,
+      "gas stations": 5,
+      "highway": 1,
+      "parking lot": 3,
+      "residential": 2,
+      "tunnel": 4
+    },
+    {
+      "dawn/dusk": 2,
+      "daytime": 0,
+      "night": 1
+    }
+  ],
+  "context_names": [
+    "weather",
+    "scene",
+    "time"
+  ],
+  "dataset": "bdd100k",
+  "files": {
+    "images.npy": {
+      "sha256": "b3feed7d8aaf2a7690dc8479bd67c5f1151c3b5e9d33268153d86ecbd92810c9"
+    },
+    "metadata.npz": {
+      "sha256": "7afbe5975a6adcce62894478b3a98a49adac6bb6813e043902883a42e74c92a7"
+    }
+  },
+  "full_test_n": 10000,
+  "interpretation": "Fixed paired deployment evaluation. A subset is not the full test set. The selection does not use labels or model performance.",
+  "manifest_hashes": {
+    "test": "14c0dfbd5fc0838c8d9f151354b2a60185a73725f07b132c214253698fb7680d",
+    "train": "c939512dc858aefd07e6f8f1d9078633b0d59902b04da3827dff6622dcef4a93",
+    "val": "0f51cceed336efec94497da0ea52b329db234d1a1ad84b952a32df391510ddff"
+  },
+  "n": 1000,
+  "negative_counts": [
+    13,
+    694,
+    179
+  ],
+  "positive_counts": [
+    987,
+    306,
+    821
+  ],
+  "preprocessing": {
+    "crop": 224,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "short_side": 255,
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "scope": "paired_subset",
+  "selection": {
+    "method": "First N IDs sorted by SHA256(UTF8(f\"{selection_seed}:{id}\")); 0 means all",
+    "samples_requested": 1000,
+    "selection_seed": 2026
+  },
+  "version": 1
+}

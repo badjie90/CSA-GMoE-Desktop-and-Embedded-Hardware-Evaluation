@@ -1,0 +1,19 @@
+{
+  "batch_size": 1,
+  "gpu_compute_time_ms": null,
+  "idle_seconds_per_repeat": 30,
+  "power_interval_ms": null,
+  "power_rail": null,
+  "power_scope": "Unverified selected-rail coverage; not automatically whole-board power.",
+  "power_timestamp_policy": "Host receipt timestamp from perf_counter; sensor update and reporting delay are not calibrated.",
+  "power_units": "W; tegrastats mW and unitless current fields converted by /1000",
+  "repeats": [],
+  "requested_active_seconds_per_repeat": 60,
+  "scope": "Synchronous ORT session.run, host inputs and outputs; includes transfers and dispatch, excludes image decoding, preprocessing, engine/session construction and metric computation.",
+  "shortened_protocol": false,
+  "skipped": true,
+  "summary": {},
+  "throughput_scope": "Completed images divided by the same continuous host wall-time window; serial batch-one requests, not trtexec pipelined throughput.",
+  "warmup_policy": "Every repeat: idle, then warmup, then counted active inference; warmup is excluded from active energy and throughput.",
+  "warmup_seconds": 30
+}

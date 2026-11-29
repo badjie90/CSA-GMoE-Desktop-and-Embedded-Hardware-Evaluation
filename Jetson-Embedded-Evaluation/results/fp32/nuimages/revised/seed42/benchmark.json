@@ -1,0 +1,181 @@
+{
+  "batch_size": 1,
+  "gpu_compute_time_ms": null,
+  "idle_seconds_per_repeat": 30.0,
+  "power_interval_ms": 100,
+  "power_rail": "VDD_IN",
+  "power_scope": "Unverified selected-rail coverage; not automatically whole-board power.",
+  "power_timestamp_policy": "Host receipt timestamp from perf_counter; sensor update and reporting delay are not calibrated.",
+  "power_units": "W; tegrastats mW and unitless current fields converted by /1000",
+  "repeats": [
+    {
+      "active_duration_seconds": 60.04384443500021,
+      "active_end_monotonic_seconds": 18453.558916853,
+      "active_start_monotonic_seconds": 18393.515072418,
+      "batch_size": 1,
+      "completed_images": 1249,
+      "energy": {
+        "active_rail_energy_j": 634.379899708493,
+        "active_rail_power_w": 10.5652778511748,
+        "active_window": {
+          "duration_seconds": 60.04384443500021,
+          "end_monotonic_seconds": 18453.558916853,
+          "joules": 634.379899708493,
+          "mean_watts": 10.5652778511748,
+          "samples_in_window": 566,
+          "start_monotonic_seconds": 18393.515072418
+        },
+        "idle_rail_power_w": 4.855763386006423,
+        "idle_window": {
+          "duration_seconds": 30.000090798999736,
+          "end_monotonic_seconds": 18363.475730408,
+          "joules": 145.67334247865108,
+          "mean_watts": 4.855763386006423,
+          "samples_in_window": 283,
+          "start_monotonic_seconds": 18333.475639609
+        },
+        "incremental_energy_negative": false,
+        "incremental_rail_energy_per_image_j": 0.2744765399086897,
+        "power_scope": "selected_rail; physical coverage must be verified",
+        "rail_energy_per_image_j": 0.5079102479651665
+      },
+      "host_latency_mean_ms": 48.066532204109016,
+      "host_latency_p50_ms": 48.01914200288593,
+      "host_latency_p95_ms": 48.29702820134116,
+      "idle_end_monotonic_seconds": 18363.475730408,
+      "idle_start_monotonic_seconds": 18333.475639609,
+      "repeat": 1,
+      "throughput_images_per_second": 20.8014661911279,
+      "warmup_completed_images": 625,
+      "warmup_end_monotonic_seconds": 18393.515065474,
+      "warmup_start_monotonic_seconds": 18363.475732008
+    },
+    {
+      "active_duration_seconds": 60.02306916300222,
+      "active_end_monotonic_seconds": 18573.690746355,
+      "active_start_monotonic_seconds": 18513.667677192,
+      "batch_size": 1,
+      "completed_images": 1246,
+      "energy": {
+        "active_rail_energy_j": 633.6177286978844,
+        "active_rail_power_w": 10.556236752525841,
+        "active_window": {
+          "duration_seconds": 60.02306916300222,
+          "end_monotonic_seconds": 18573.690746355,
+          "joules": 633.6177286978844,
+          "mean_watts": 10.556236752525841,
+          "samples_in_window": 566,
+          "start_monotonic_seconds": 18513.667677192
+        },
+        "idle_rail_power_w": 4.865769599659594,
+        "idle_window": {
+          "duration_seconds": 30.000280592998024,
+          "end_monotonic_seconds": 18483.658189093,
+          "joules": 145.9744532906675,
+          "mean_watts": 4.865769599659594,
+          "samples_in_window": 282,
+          "start_monotonic_seconds": 18453.6579085
+        },
+        "incremental_energy_negative": false,
+        "incremental_rail_energy_per_image_j": 0.2741246416422817,
+        "power_scope": "selected_rail; physical coverage must be verified",
+        "rail_energy_per_image_j": 0.5085214516034385
+      },
+      "host_latency_mean_ms": 48.16515165165938,
+      "host_latency_p50_ms": 48.18755849919398,
+      "host_latency_p95_ms": 48.33937974854052,
+      "idle_end_monotonic_seconds": 18483.658189093,
+      "idle_start_monotonic_seconds": 18453.6579085,
+      "repeat": 2,
+      "throughput_images_per_second": 20.758685241774096,
+      "warmup_completed_images": 624,
+      "warmup_end_monotonic_seconds": 18513.667670343,
+      "warmup_start_monotonic_seconds": 18483.658190725
+    },
+    {
+      "active_duration_seconds": 60.01861083100084,
+      "active_end_monotonic_seconds": 18693.786776917,
+      "active_start_monotonic_seconds": 18633.768166086,
+      "batch_size": 1,
+      "completed_images": 1247,
+      "energy": {
+        "active_rail_energy_j": 633.5112719578134,
+        "active_rail_power_w": 10.555247167276852,
+        "active_window": {
+          "duration_seconds": 60.01861083100084,
+          "end_monotonic_seconds": 18693.786776917,
+          "joules": 633.5112719578134,
+          "mean_watts": 10.555247167276852,
+          "samples_in_window": 566,
+          "start_monotonic_seconds": 18633.768166086
+        },
+        "idle_rail_power_w": 4.870946919088021,
+        "idle_window": {
+          "duration_seconds": 30.000091107001936,
+          "end_monotonic_seconds": 18603.75150899,
+          "joules": 146.12885135001102,
+          "mean_watts": 4.870946919088021,
+          "samples_in_window": 282,
+          "start_monotonic_seconds": 18573.751417883
+        },
+        "incremental_energy_negative": false,
+        "incremental_rail_energy_per_image_j": 0.27358765392350193,
+        "power_scope": "selected_rail; physical coverage must be verified",
+        "rail_energy_per_image_j": 0.5080282854513339
+      },
+      "host_latency_mean_ms": 48.12321704168423,
+      "host_latency_p50_ms": 48.15307399985613,
+      "host_latency_p95_ms": 48.33743860035611,
+      "idle_end_monotonic_seconds": 18603.75150899,
+      "idle_start_monotonic_seconds": 18573.751417883,
+      "repeat": 3,
+      "throughput_images_per_second": 20.776888747246694,
+      "warmup_completed_images": 624,
+      "warmup_end_monotonic_seconds": 18633.76816135,
+      "warmup_start_monotonic_seconds": 18603.751510239
+    }
+  ],
+  "requested_active_seconds_per_repeat": 60.0,
+  "resident_buffer_images": 32,
+  "scope": "Synchronous ORT session.run, host inputs and outputs; includes transfers and dispatch, excludes image decoding, preprocessing, engine/session construction and metric computation.",
+  "shortened_protocol": false,
+  "skipped": false,
+  "summary": {
+    "active_rail_power_w": {
+      "mean": 10.558920590325831,
+      "repeat_sample_sd": 0.005527738585319648
+    },
+    "host_latency_mean_ms": {
+      "mean": 48.11830029915088,
+      "repeat_sample_sd": 0.04949322808869041
+    },
+    "host_latency_p50_ms": {
+      "mean": 48.11992483397868,
+      "repeat_sample_sd": 0.08896729430497678
+    },
+    "host_latency_p95_ms": {
+      "mean": 48.32461551674593,
+      "repeat_sample_sd": 0.023911022405996924
+    },
+    "idle_rail_power_w": {
+      "mean": 4.864159968251346,
+      "repeat_sample_sd": 0.007718685390842734
+    },
+    "incremental_rail_energy_per_image_j": {
+      "mean": 0.27406294515815777,
+      "repeat_sample_sd": 0.00044764317908435407
+    },
+    "rail_energy_per_image_j": {
+      "mean": 0.5081533283399797,
+      "repeat_sample_sd": 0.0003242210123664046
+    },
+    "throughput_images_per_second": {
+      "mean": 20.779013393382897,
+      "repeat_sample_sd": 0.0214694666400045
+    }
+  },
+  "throughput_scope": "Completed images divided by the same continuous host wall-time window; serial batch-one requests, not trtexec pipelined throughput.",
+  "uncertainty": "Sample SD across repeated measurement windows for one frozen checkpoint, not across training seeds.",
+  "warmup_policy": "Every repeat: idle, then warmup, then counted active inference; warmup is excluded from active energy and throughput.",
+  "warmup_seconds": 30.0
+}

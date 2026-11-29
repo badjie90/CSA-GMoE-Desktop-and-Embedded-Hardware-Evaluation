@@ -1,0 +1,118 @@
+{
+  "accuracy_pass_seconds_including_cache_reads": 49.16768612599844,
+  "batch_size": 1,
+  "checkpoint_sha256": "67018f07b4897d1f739221c5501e98cca8d8d7c20df821a7d6bee1b6680236ea",
+  "classes": [
+    "car",
+    "pedestrian",
+    "traffic_cone"
+  ],
+  "cpu_integration_check": false,
+  "dataset": "nuimages",
+  "fixture_parity": {
+    "atol": 2e-05,
+    "interpretation": "Original CPU-export tolerance check; real-image paired comparison is also required.",
+    "outputs": {
+      "expert_probabilities": {
+        "allclose": true,
+        "max_abs_error": 3.844499588012695e-06
+      },
+      "probabilities": {
+        "allclose": true,
+        "max_abs_error": 6.020069122314453e-06
+      },
+      "routing": {
+        "allclose": true,
+        "max_abs_error": 4.76837158203125e-07
+      }
+    },
+    "passed": true,
+    "rtol": 0.0002
+  },
+  "full_test_n": 16445,
+  "model_sha256": "a67ad2501041533478ef2373246d889226b401197a0abb7c4af05358d4bd2d26",
+  "n": 1000,
+  "numpy": "1.26.4",
+  "onnxruntime": "1.28.0+reachy.jp72.cu132.sm87",
+  "pack_manifest_sha256": "8bc7357f44fa5e598c06b5b438276631224f8c8de361fc1f5ca051c9984d5e49",
+  "platform": "Linux-6.8.12-1021-tegra-aarch64-with-glibc2.39",
+  "precision_policy": {
+    "cuda_use_tf32_effective": "0",
+    "cuda_use_tf32_requested": false,
+    "onnx_io_precision": "FP32",
+    "tensorrt_fp16_requested": false,
+    "tensorrt_int8_requested": false,
+    "tensorrt_tf32": "Not controlled by this runner; FP32 I/O does not certify IEEE FP32 internals."
+  },
+  "predictions_sha256": "d3e8dd67f9140dde52dba9e83e6a54c1defb2ce071f6383ad72a1dc3fc4077ee",
+  "profile_audit": {
+    "cpu_nodes_observed": false,
+    "interpretation": "Node execution events from one prepared real image and the optional parity fixture; availability alone does not establish placement.",
+    "operations_by_provider": {
+      "CUDAExecutionProvider": [
+        "Add",
+        "BiasGelu",
+        "Concat",
+        "Conv",
+        "Div",
+        "Flatten",
+        "Gelu",
+        "Gemm",
+        "GlobalAveragePool",
+        "LayerNormalization",
+        "MatMul",
+        "Mul",
+        "ReduceL2",
+        "ReduceMean",
+        "ReduceSum",
+        "Sigmoid",
+        "Softmax",
+        "Split",
+        "Squeeze",
+        "Transpose",
+        "Unsqueeze"
+      ]
+    },
+    "provider_node_event_counts": {
+      "CUDAExecutionProvider": 760
+    }
+  },
+  "profile_file": "accuracy_profile_2026-11-26_16-32-14_169.json",
+  "profile_scope": "One prepared real image plus optional exported fixture; profiling ended before full accuracy and benchmark loops.",
+  "provider_options": {
+    "CPUExecutionProvider": {},
+    "CUDAExecutionProvider": {
+      "arena_extend_strategy": "kNextPowerOfTwo",
+      "cudnn_conv1d_pad_to_nc1d": "0",
+      "cudnn_conv_algo_search": "EXHAUSTIVE",
+      "cudnn_conv_use_max_workspace": "1",
+      "device_id": "0",
+      "do_copy_in_default_stream": "1",
+      "enable_cuda_graph": "0",
+      "enable_cudnn": "1",
+      "fuse_conv_bias": "0",
+      "gpu_external_alloc": "0",
+      "gpu_external_empty_cache": "0",
+      "gpu_external_free": "0",
+      "gpu_mem_limit": "18446744073709551615",
+      "has_user_compute_stream": "0",
+      "prefer_nhwc": "0",
+      "sdpa_kernel": "0",
+      "tunable_op_enable": "0",
+      "tunable_op_max_tuning_duration_ms": "0",
+      "tunable_op_tuning_enable": "0",
+      "use_ep_level_unified_stream": "0",
+      "use_tf32": "0",
+      "user_compute_stream": "0"
+    }
+  },
+  "requested_provider": "CUDAExecutionProvider",
+  "scope": "paired_subset",
+  "seed": 42,
+  "session_providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "smoke": false,
+  "variant": "conventional"
+}

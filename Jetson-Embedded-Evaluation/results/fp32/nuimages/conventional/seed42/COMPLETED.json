@@ -1,0 +1,8 @@
+{
+  "benchmark_csv_sha256": "4568cb8ad39d54847e6cbbe09a4e7ff489020c71270f8fb8df1a61780abaa63b",
+  "benchmark_sha256": "4e01b3e07b1b52d99c26962d71206535be87b0d3179bb02866ad9033595f44fd",
+  "metadata_sha256": "29cf44e958d39519215f1ed28f628f3bed5b5af3ab45a572064b6b7a210cbd04",
+  "n": 1000,
+  "predictions_sha256": "d3e8dd67f9140dde52dba9e83e6a54c1defb2ce071f6383ad72a1dc3fc4077ee",
+  "scope": "paired_subset"
+}

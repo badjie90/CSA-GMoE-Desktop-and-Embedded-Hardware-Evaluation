@@ -1,0 +1,180 @@
+{
+  "aggregation": "weighted features followed by fused head; do not average expert probabilities",
+  "architecture_version": "csa-clean-v1",
+  "checkpoint_epoch": 29,
+  "checkpoint_sha256": "67018f07b4897d1f739221c5501e98cca8d8d7c20df821a7d6bee1b6680236ea",
+  "classes": [
+    "car",
+    "pedestrian",
+    "traffic_cone"
+  ],
+  "component_contract": "backbone(image)->features; gate(features)->routing; expert_i(features)->embedding,logits,probabilities; fusion(stacked embeddings,routing)->logits,probabilities",
+  "components": {
+    "backbone": {
+      "bytes": 111581747,
+      "file": "backbone.onnx",
+      "inputs": [
+        "image"
+      ],
+      "max_abs_error": 4.291534423828125e-06,
+      "outputs": [
+        "features"
+      ],
+      "parity_batches": [
+        1,
+        2
+      ],
+      "sha256": "85826ae4d3ffe42e29cb4c03f4449052152aafe45f53abe86142eb0b7bc60aaa"
+    },
+    "expert_0": {
+      "bytes": 20486503,
+      "file": "expert_0.onnx",
+      "inputs": [
+        "features"
+      ],
+      "max_abs_error": 5.7220458984375e-06,
+      "outputs": [
+        "embedding",
+        "object_logits",
+        "object_probabilities"
+      ],
+      "parity_batches": [
+        1,
+        2
+      ],
+      "sha256": "da050b005bec1c8dd81f5234a262a6af8800e3ce93a8410491d9fdb0c9ed672e"
+    },
+    "expert_1": {
+      "bytes": 20486503,
+      "file": "expert_1.onnx",
+      "inputs": [
+        "features"
+      ],
+      "max_abs_error": 8.58306884765625e-06,
+      "outputs": [
+        "embedding",
+        "object_logits",
+        "object_probabilities"
+      ],
+      "parity_batches": [
+        1,
+        2
+      ],
+      "sha256": "b0e40c1f4c36b1ae04698fcab4fc62605f8979949473c885171caad51ca7346a"
+    },
+    "expert_2": {
+      "bytes": 20486503,
+      "file": "expert_2.onnx",
+      "inputs": [
+        "features"
+      ],
+      "max_abs_error": 7.152557373046875e-06,
+      "outputs": [
+        "embedding",
+        "object_logits",
+        "object_probabilities"
+      ],
+      "parity_batches": [
+        1,
+        2
+      ],
+      "sha256": "f16eded43beca8423124e900cbc722b07463a6819cab53966c92dc9187afd484"
+    },
+    "fusion": {
+      "bytes": 1589447,
+      "file": "fusion.onnx",
+      "inputs": [
+        "expert_features",
+        "routing"
+      ],
+      "max_abs_error": 2.384185791015625e-07,
+      "outputs": [
+        "object_logits",
+        "probabilities"
+      ],
+      "parity_batches": [
+        1,
+        2
+      ],
+      "sha256": "cc5775350d988aa4bb9e6ceaf109d3351783f65deafbe7230d2e6e79634fcf2c"
+    },
+    "gate": {
+      "bytes": 798578,
+      "file": "gate.onnx",
+      "inputs": [
+        "features"
+      ],
+      "max_abs_error": 5.960464477539062e-07,
+      "outputs": [
+        "gate_logits",
+        "routing"
+      ],
+      "parity_batches": [
+        1,
+        2
+      ],
+      "sha256": "81a9e0f07134e75f440762c1d10149b73666f699204f7a5fe30c6198811df473"
+    },
+    "model": {
+      "bytes": 175452483,
+      "file": "model.onnx",
+      "inputs": [
+        "image"
+      ],
+      "max_abs_error": 3.725290298461914e-07,
+      "outputs": [
+        "probabilities",
+        "routing",
+        "expert_probabilities"
+      ],
+      "parity_batches": [
+        1,
+        2
+      ],
+      "sha256": "a67ad2501041533478ef2373246d889226b401197a0abb7c4af05358d4bd2d26"
+    }
+  },
+  "composed_max_abs_error": 1.0943040251731873e-07,
+  "dataset": "nuimages",
+  "deployment_note": "Build and validate TensorRT on the target Jetson/JetPack; no device performance claim from CPU checks.",
+  "dynamic_axis": "batch only",
+  "feature_dimension": 768,
+  "image_input": {
+    "center_crop": 224,
+    "color": "RGB",
+    "dtype": "float32",
+    "layout": "NCHW",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "pixel_scale": "divide uint8 by 255 before normalization",
+    "resize_short_side": 255,
+    "shape": [
+      "batch",
+      3,
+      224,
+      224
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "jetson_tensorrt_validated": false,
+  "manifest_hashes": {
+    "test": "0d12db19f226dcf60ff7e72483d364b305b3e2066e86b34acfd7d46fe9509edb",
+    "train": "0714e0f49e2c413fe8145baa63295808e688c2b0e1551d9ede257f68cfc1b89e",
+    "val": "8147a993b7172f8c4c751e817f6ed24d9d9bd367ef89f61df583b65f95d94525"
+  },
+  "num_experts": 3,
+  "onnxruntime_version": "1.19.2",
+  "opset": 17,
+  "precision": "FP32",
+  "seed": 42,
+  "smoke": false,
+  "threshold": 0.5,
+  "variant": "conventional"
+}
