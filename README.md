@@ -1,9 +1,5 @@
-# CSA-GMoE-Desktop-and-Embedded-Hardware-Evaluation
-Official implementation, reproducibility artifacts, and embedded hardware evaluation of CSA-GMoE with context-conditioned competence supervision and gradient-decoupled routing for autonomous driving perception.
-
-
-
 # CSA-GMoE: training, evaluation and Jetson reproduction
+Official implementation, reproducibility artifacts, and embedded hardware evaluation of CSA-GMoE with context-conditioned competence supervision and gradient-decoupled routing for autonomous driving perception.
 
 This repository contains the implementation and reproducible workflows for Condition-Supervised Adaptive Gating Mixture-of-Experts (CSA-GMoE). It covers image-level multi-label classification on BDD100K and nuImages, the complete 100-run desktop experiment, checkpoint evaluation, ONNX export and the paired Jetson Orin Nano deployment study.
 
