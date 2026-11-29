@@ -3,8 +3,7 @@ Official implementation, reproducibility artifacts, and embedded hardware evalua
 
 This repository contains the implementation and reproducible workflows for Condition-Supervised Adaptive Gating Mixture-of-Experts (CSA-GMoE). It covers image-level multi-label classification on BDD100K and nuImages, the complete 100-run desktop experiment, checkpoint evaluation, ONNX export and the paired Jetson Orin Nano deployment study.
 
-The Git repository is deliberately lightweight. It includes code, configurations, tests, compact reference results, compressed portable manifests and a SHA-256 index of the 100 selected checkpoints. **It does not include dataset images, checkpoint weights, ONNX binaries or preprocessed image packs.** Train the models yourself or obtain a separately published, matching checkpoint deposit. `<GITHUB_REPOSITORY_URL>` and `<CHECKPOINT_DEPOSIT_URL>` are publication placeholders; no public repository or checkpoint download is implied by those names.
-
+The Git repository includes code, configurations, tests, compact reference results, compressed portable manifests, and a SHA-256 index of the 100 selected checkpoints. **It does not include dataset images, checkpoint weights, ONNX binaries or preprocessed image packs.** Train the models yourself following the reproduction guidelines.
 
 ## Contents
 
